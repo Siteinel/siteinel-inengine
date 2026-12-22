@@ -9,7 +9,7 @@ Keeps AI bots out of an InEngine site. This module switches [siteinel/laravel](h
 ## Install
 
 ```bash
-composer require siteinel/guard:^0.1@beta siteinel/laravel:^0.1@beta
+composer require siteinel/guard:^0.1@beta siteinel/laravel:^0.1@beta inengine/modulus:^0.1@beta
 php artisan modulus:enable siteinel/guard
 php artisan siteinel:status
 ```

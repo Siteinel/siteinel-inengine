@@ -14,7 +14,7 @@ use Spatie\LaravelPackageTools\Package;
  */
 class GuardServiceProvider extends ModuleServiceProvider
 {
-    public const VERSION = '0.1.0-beta.3';
+    public const VERSION = '0.1.1-beta.1';
 
     public function configurePackage(Package $package): void
     {
